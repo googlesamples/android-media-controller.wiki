@@ -5,7 +5,7 @@ A [`Test`](https://github.com/googlesamples/android-media-controller/blob/6a4f8e
 * Variables needed throughout the test, such as a reference to the media app’s MediaController
 * A list of [`TestStep`](https://github.com/googlesamples/android-media-controller/blob/6a4f8e621213efae38b450ed774d8b124326024e/mediacontroller/src/main/java/com/example/android/mediacontroller/MediaAppTestDetails.kt#L230-L253) objects to run (hereafter referred to as _steps_).
 
-
+[[Test Structure.png]]
 
 The `Test` runs the current step when the MediaController observes a change in either the PlaybackState or Metadata. A `TestStep` can return one of three possible values: 
 
