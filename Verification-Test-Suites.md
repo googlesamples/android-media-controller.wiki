@@ -21,7 +21,7 @@ test results in a failure, the suite will continue to run unless the user cancel
 it. Once the full suite is finished, the results are displayed as a
 list of tests, status, and logs. This gives the user an overview of the global feature they were testing.     
 
-## Adding A Test Suite
+## Adding a Test Suite
 
 1. The first step is to follow the [`Adding a test`](https://github.com/googlesamples/android-media-controller/wiki/Verification-Tests#adding-a-test) until all of the desired
 implementation testing is covered using the `Test` data type. One important
