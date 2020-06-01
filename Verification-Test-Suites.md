@@ -31,28 +31,28 @@ set to true. This will help the test suite infrastructure determine which tests
 need configuration before the suite is ran.
 1. Add your test to the MCT Mobile tests using the [`Mobile App`](https://github.com/googlesamples/android-media-controller/blob/master/mediacontroller/src/main/java/com/example/android/mediacontroller/MediaAppTestingActivity.kt#L616) Section of the
 Test tutorial.  
-1.Verify that each of the tests work individually using the `Tests` page before
+1. Verify that each of the tests work individually using the `Tests` page before
 adding them to the suite.
 1. Construct an array of tests you want in your suite like.
-```Kotlin
-val basicTestList = arrayOf(
-        playTest,
-        pauseTest,
-        stopTest,
-        skipToNextTest,
-        skipToPrevTest,
-        seekToTest
-)
-```
+   ```Kotlin
+   val basicTestList = arrayOf(
+           playTest,
+           pauseTest,
+           stopTest,
+           skipToNextTest,
+           skipToPrevTest,
+           seekToTest
+   )
+   ```
 1. Construct a test suite Data Structure passing in the name of your suite,
 a description of your suite, the list of tests constructed in the previous test,
 and the context.
-```Kotlin
-val basicTestSuite = MediaAppTestSuite("Basic Tests", "Basic media test description.", basicTests, testSuiteResults, applicationContext)
-```
+   ```Kotlin
+   val basicTestSuite = MediaAppTestSuite("Basic Tests", "Basic media test description.", basicTests, testSuiteResults, applicationContext)
+   ```
 1. Add the test suite to the test suite list.
-```Kotlin
- testSuites.add(basicTestSuite)
-```
+   ```Kotlin
+   testSuites.add(basicTestSuite)
+   ```
 
 You can use the [`basic test suite`](https://github.com/googlesamples/android-media-controller/blob/master/mediacontroller/src/main/java/com/example/android/mediacontroller/MediaAppTestingActivity.kt#L925) as an example of of how to add a test suite.
