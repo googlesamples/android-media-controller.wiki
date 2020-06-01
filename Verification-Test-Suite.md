@@ -1,4 +1,9 @@
 # Test Suites
+
+<p align="center">
+<img width="169" height="300" src="https://github.com/googlesamples/android-media-controller/blob/master/screenshots/ex_test_suite.gif">
+</p>
+
 A [`Test Suite`](https://github.com/googlesamples/android-media-controller/blob/master/mediacontroller/src/main/java/com/example/android/mediacontroller/MediaAppTestSuite.kt#L50) is a grouping of a series of tests to validate a specific
 use-case for a Media Controller integration. For example a useful test suite
 might validate the basic Google Assistant media control functionality and
